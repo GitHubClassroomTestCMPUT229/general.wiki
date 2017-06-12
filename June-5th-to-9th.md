@@ -1,7 +1,7 @@
 - Looked into accessing public email through GitHub so that we don't need to store that sensitive information.  
     - We are able to query GitHub in order to obtain emails that users have marked as public, but we cannot access this data until it has been explicitly indicated to be public by the user.  
     - Created a walkthrough for how this can be done at https://github.com/GitHubClassroomTestCMPUT229/service/wiki/Set-Up-Public-Email-on-GitHub-Profile.
-    - Once this process has been followed, the user account will have an email visible within it, and accessible through the PyGitHub NamedUser.email property.
+    - Once this process has been followed, the user account will have an email visible within it, and be accessible through the PyGitHub NamedUser.email property.
     - This allows students to set their ualberta email to be the one they receive notifications at, and allows them to select another email address if they would prefer to receive notifications at that address.
 
 - Have managed to set up the tool to find the git commit to GitHub that occurs at the latest on the deadline.

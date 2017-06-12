@@ -12,6 +12,10 @@
 - Determined that moss is capable of treating all historical submissions within a directory as a single program, preventing pairwise comparison between historical files.
     - The tool can accept a commandline parameter to point the scripts to a directory containing the old submissions.  
     - Calling: classroom_manager.py -A \<archives> -c
+
+- Set the marker to create a summary.csv file  
+    - Tracks the proportion of correct responses made.  
+    - Identifies the test cases failed.  
     
 - Topic T2
     - Finished a sketch of the content for the video for T2.

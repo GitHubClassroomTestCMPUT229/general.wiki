@@ -12,3 +12,4 @@
 
 - Looking into Grading on GitHub.
     - Uses Jarvis, another CI tool.
+    - Line-by-line commenting already supported by GitHub.  Is not new feature.

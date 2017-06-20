@@ -13,3 +13,7 @@
 - Looking into Grading on GitHub.
     - Uses Jarvis, another CI tool.
     - Line-by-line commenting already supported by GitHub.  Is not new feature.
+
+- For the introductory videos, I would like to move the text files over to Google Drive to add spellchecking & formatting.
+
+- LibreOffice Impress tends to freeze the computer.  I will view the slides in Google Drive as I work from them to circumvent this.  
